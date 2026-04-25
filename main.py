@@ -4,6 +4,7 @@ import argparse
 import sys
 from pathlib import Path
 
+
 class ImageProcessor:
     
     def __init__(self, input_path: str):
